@@ -10,7 +10,7 @@ Responsible for overall TRACI Project.
 
 ## Jane Bare, Subject Matter Expert (SME)
 [Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd). 
-Responsible for general project oversight and [NRMRL](https://intranet.ord.epa.gov/nrmrl/home)serves as the LCA SME for TRACI.
+Responsible for general project oversight and serves as the LCA SME for TRACI.
 ***
 
 ## Dr. Michael Gonzalez, Branch Chief
