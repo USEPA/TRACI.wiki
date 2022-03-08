@@ -1,23 +1,17 @@
-# Dr. Randy Parker, Branch Chief
-[Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd). 
-Serve as the primary point of contact for all management issues related to this Project and TRACI software.
+
+
+## Dr. Michael Gonzalez, Branch Chief
+[US EPA -- Environmental Decision Analytics Branch (EDAB).](https://www.epa.gov/aboutepa/about-land-remediation-technology-division)  
+Provides management support and oversight to the [Land Remediation & Technology Division (LRTD)](https://www.epa.gov/aboutepa/about-land-remediation-technology-division) software projects maintained in EPA GitHub. gonzalez.michael@epa.gov
 ***
 
 ## Dr. Briana Niblick, Principal Investigator (PI) and Technical Lead
-[Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd). 
 Responsible for overall TRACI Project.
 ***
 
 ## Jane Bare, Subject Matter Expert (SME)
-[Life Cycle and Decision Support Branch (LCDSB)](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd). 
 Responsible for general project oversight and serves as the LCA SME for TRACI.
 ***
 
-## Dr. Michael Gonzalez, Branch Chief
-[Emerging Chemistry and Engineering Branch.](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd)  
-Provides management support and oversight to the [Land and Materials Management Division](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd) software projects maintained in EPA GitHub.
-***
-
 ## Dr. Daniel Young, Software Configuration Management (SCM)
-[Emerging Chemistry and Engineering Branch.](https://intranet.ord.epa.gov/nrmrl/land-and-materials-management-division-lmmd)  
 Provides software quality assurance, testing, development, and implementation support as needed.
