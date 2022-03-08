@@ -16,7 +16,7 @@ is QA'd and uploaded by CESER/LRTD/EDAB research staff or contractor support. Ac
 1. **Windows** development machine preferred
 2. **Git** - [https://git-scm.com/downloads](https://git-scm.com/downloads)
 a.  Plus any Git clients.
-3. **Python 3.9.1** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
+3. **Python 3.10.2** - [https://www.python.org/downloads/](https://www.python.org/downloads/)
 a.  When installing, make sure that pip gets chosen as an additional feature.
 4. Latest version of **Pip**. Included with Python installation.
 5. **Visual Studio Code** - [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
