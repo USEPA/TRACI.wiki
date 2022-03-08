@@ -77,29 +77,6 @@ These steps use the Windows Command Prompt to set up the Python environments nec
     * If the virtual environment is not listed, choose the Browse option to find the right version.
     * Navigate to the **python.exe** file in your virtual environment directory, by default **C:\Users\username\Envs\traci\Scripts\python.exe**
 
-## Installing Spatial Dependencies for Data Viz
-
-### Install GDAL W10
-
-1. Download the ​64bit OSGeo4W network installer @ [gdal](http://download.osgeo.org/osgeo4w/osgeo4w-setup-x86_64.exe)
-2. Run the installer.
-3. Select Express Install, and Next.
-4. Pick one or more packages to install, and Next.
-5. The selected packages and their required sub packages will be downloaded and installed automatically.
-
-### Install GDAL Fedora 34/RHEL
-
-1. dnf install gdal-devel
-
-### Install PostGIS
-
-The easiest way to install PostGIS is via Stack Builder, which is usually launched immediately after installing PostgreSQL. If you have an existing PostgreSQL instance and need to install PostGIS, you can still use Stack Builder:
-
-1. Open a file explorer and navigate to the PostgreSQL binary directory, something like **C:\Program Files\PostgreSQL\12\bin\**
-2. Locate and double click the StackBuilder.exe file.
-3. Select the PostgreSQL version to modify.
-4. Expand the spatial dropdown and select to install **PostGIS 3.1**
-
 ## BUILD and RUN DJANGO APP
 
 1. Set up a PostgreSQL server if one is not already installed on the machine.
