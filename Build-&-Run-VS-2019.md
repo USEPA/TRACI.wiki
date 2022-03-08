@@ -47,7 +47,7 @@ a.  When installing, make sure that pip gets chosen as an additional feature.
 4. Latest version of **Pip**. Included with Python installation.
 5. **Visual Studio Professional 2019** - [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
 or other Integrated Development Environment with support for Django apps.
-   * The free Community Edition is sufficient.
+   - The free Community Edition is sufficient.
 6. **PostgreSQL** v 10 or higher.
 7. **PgAdmin4**
 
@@ -57,9 +57,9 @@ These steps use the Windows Command Prompt to set up the Python environments nec
 
 1. Add pip to your path if necessary.
 2. Install necessary packages
-    * **pip install virtualenv**
-    * **pip install virtualenvwrapper**
-    * **pip install virtualenvwrapper-win**
+    - **pip install virtualenv**
+    - **pip install virtualenvwrapper**
+    - **pip install virtualenvwrapper-win**
 3. Add an environment variable WORKON_HOME to specify the path to store environments. By default, this is **%USERPROFILE%\Envs**
 4. Create a Food Waste virtual environment with the command **mkvirtualenv traci**
 5. Switch between environments with the command **workon {traci}**
@@ -76,25 +76,25 @@ If it does, then delete them. You’ll need to set up your local environment any
 5. Submit and click next. Choose manage.py as the startup file and press next.
 6. On this final page, select **both** check boxes and change the project type to **Django Web Project**. Click finish.
 7. In the solution explorer, right click on Python Environments and select Add Virtual Environment.
-    * Navigate the location to the virtual environment previously created (look in %USERPROFILE%\Envs).
+    - Navigate the location to the virtual environment previously created (look in %USERPROFILE%\Envs).
         Alternatively, you can just create a new one in the default location through Visual Studio,
         which is inside the source code. This is okay and will be ignored by git
 8. In the solution explorer, right click on the new virtual environment and select install from requirements.txt
-    * Alternatively, you can do this via command line with the following commands
-        * **cd /working/directory**
-        * **workon {traci_env}**
-        * **pip install –r requirements.txt**
+    - Alternatively, you can do this via command line with the following commands
+        - **cd /working/directory**
+        - **workon {traci_env}**
+        - **pip install –r requirements.txt**
 9. Create a database called traci and import the latest data from the databases/ directory.
 10. Download and configure the [local_settings.py](local_settings.py) file. Make sure to configure the proper Database settings.
 
 ## 1.6. INSTALLATION SETUP IDE
 
 1. Install Git @ <https://git-scm.com/downloads>
-    * Additionally, install any GUI based client you’d like to use, such as Git Hub Desktop: <https://desktop.github.com/>
+    - Additionally, install any GUI based client you’d like to use, such as Git Hub Desktop: <https://desktop.github.com/>
 2. Clone the repository to a local location. For example: C:\Repos\traci
 3. If the clone fails, you may need to extend the available path length and restart the cloning process:
-    * From the git hub install, open Git shell (Alternatively, open Powershell.exe and cd to C:\Users\username\Documents\GitHub)
-    * Type the command:
+    - From the git hub install, open Git shell (Alternatively, open Powershell.exe and cd to C:\Users\username\Documents\GitHub)
+    - Type the command:
         **git config –system core.longpaths true**
 
 ## 1.7. Install postgreSQL @ <https://www.postgresql.org/download/windows/>
@@ -190,8 +190,8 @@ Update traci Web Tool from US EPA GitHub server
 <https://github.com/USEPA/traci>
 From root E4S folder, execute as sudo:
 
-* **git add [file_names]** (if any new files/directories were created)
-  * **git commit -m "Insert Comments Here"**
-  * **git remote add origin <https://dyoung11@github.com/USEPA/traci.git>**
-  * **git push origin master/branch_name** (to merge server version with github version)
-  * **git pull origin master/branch_name** (to merge github version with server version)
+- **git add [file_names]** (if any new files/directories were created)
+  - **git commit -m "Insert Comments Here"**
+  - **git remote add origin <https://dyoung11@github.com/USEPA/traci.git>**
+  - **git push origin master/branch_name** (to merge server version with github version)
+  - **git pull origin master/branch_name** (to merge github version with server version)

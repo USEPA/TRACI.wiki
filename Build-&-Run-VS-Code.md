@@ -14,8 +14,8 @@
     - [1.9.2. traci](#192-traci)
       - [1.9.2.1. Weekly security update commands](#1921-weekly-security-update-commands)
 
-
 ***
+
 # 1. Installation Instructions for Developers
 
 The software has been developed by CESER to run as a Django/Python web app on the EPA RTP RHEL server.
@@ -46,9 +46,9 @@ These steps use the Windows Command Prompt to set up the Python environments nec
 
 1. Add pip to your path if necessary.
 2. Install necessary packages
-    * **pip install virtualenv**
-    * **pip install virtualenvwrapper**
-    * **pip install virtualenvwrapper-win**
+    - **pip install virtualenv**
+    - **pip install virtualenvwrapper**
+    - **pip install virtualenvwrapper-win**
 3. Add an environment variable WORKON_HOME to specify the path to store environments. By default, this is **%USERPROFILE%\Envs**
 4. Create a Food Waste virtual environment with the command **mkvirtualenv traci**
 5. Switch between environments with the command **workon {traci}**
@@ -56,11 +56,11 @@ These steps use the Windows Command Prompt to set up the Python environments nec
 ## 1.4. INSTALLATION SETUP IDE
 
 1. Install Git @ <https://git-scm.com/downloads>
-    * Additionally, install any GUI based client you’d like to use, such as Git Hub Desktop: <https://desktop.github.com/>
+    - Additionally, install any GUI based client you’d like to use, such as Git Hub Desktop: <https://desktop.github.com/>
 2. Clone the repository to a local location. For example: C:\Repos\traci
 3. If the clone fails, you may need to extend the available path length and restart the cloning process:
-    * From the git hub install, open Git shell (Alternatively, open Powershell.exe and cd to C:\Users\username\Documents\GitHub)
-    * Type the command:
+    - From the git hub install, open Git shell (Alternatively, open Powershell.exe and cd to C:\Users\username\Documents\GitHub)
+    - Type the command:
         **git config –system core.longpaths true**
 
 ## 1.5. Install postgreSQL @ <https://www.postgresql.org/download/windows/>
@@ -138,8 +138,8 @@ Update traci Web Tool from US EPA GitHub server
 <https://github.com/USEPA/traci>
 From root E4S folder, execute as sudo:
 
-* **git add [file_names]** (if any new files/directories were created)
-  * **git commit -m "Insert Comments Here"**
-  * **git remote add origin <https://dyoung11@github.com/USEPA/traci.git>**
-  * **git push origin master/branch_name** (to merge server version with github version)
-  * **git pull origin master/branch_name** (to merge github version with server version)
+- **git add [file_names]** (if any new files/directories were created)
+  - **git commit -m "Insert Comments Here"**
+  - **git remote add origin <https://dyoung11@github.com/USEPA/traci.git>**
+  - **git push origin master/branch_name** (to merge server version with github version)
+  - **git pull origin master/branch_name** (to merge github version with server version)
