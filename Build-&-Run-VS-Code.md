@@ -68,14 +68,14 @@ These steps use the Windows Command Prompt to set up the Python environments nec
     * **pip install virtualenv**
     * **pip install virtualenvwrapper**
     * **pip install virtualenvwrapper-win**
-    * Create a scfw virtual environment with the command **mkvirtualenv traci**
+    * Create a traci virtual environment with the command **mkvirtualenv traci**
 
-### Add the 'scfw' virtual environment to VS Code
+### Add the 'traci' virtual environment to VS Code
 
     * In the bottom-left corner of the application, click the box that shows your current Python version.
-    * In the resulting dropdown at the top of the application, choose the proper virtual environment.
+    * In the resulting drop down at the top of the application, choose the proper virtual environment.
     * If the virtual environment is not listed, choose the Browse option to find the right version.
-    * Navigate to the **python.exe** file in your virtual environment directory, by default **C:\Users\username\Envs\scfw\Scripts\python.exe**
+    * Navigate to the **python.exe** file in your virtual environment directory, by default **C:\Users\username\Envs\traci\Scripts\python.exe**
 
 ## Installing Spatial Dependencies for Data Viz
 
@@ -143,7 +143,7 @@ Fedora Command Line. The 'dnf' command (equivalent to apt-get)
 
 Update traci Web Tool from US EPA GitHub server
 <https://github.com/USEPA/traci>
-From root E4S folder, execute as su:
+From root E4S folder, execute as sudo:
 
 * **git add [file_names]** (if any new files/directories were created)
   * **git commit -m "Insert Comments Here"**
