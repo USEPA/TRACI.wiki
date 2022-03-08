@@ -3,7 +3,7 @@
 The software has been developed by CESER to run as a Django/Python web app on the EPA RTP RHEL server.
 No build & run instructions for users is therefore required. All data uploaded to the RTP RHEL server
 is QA'd and uploaded by CESER/LRTD/EDAB research staff or contractor support. Access this tool @
-<https://scfw.epa.gov> for use.
+<https://traci.epa.gov> for use.
 
 ## Local Installation
 
