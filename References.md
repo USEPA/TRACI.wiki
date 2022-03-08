@@ -23,8 +23,7 @@
 
 * IPCC (Intergovernmental Panel on Climate Change) (1996). Climate Change 1995:  The Science of Climate Change.  Intergovernmental Panel on Climate Change. J.T. Houghton, L. G. Meira Filho, B.A. Callanderet al. Cambridge, UK.
 * IPCC (Intergovernmental Panel on Climate Change) (2001). Climate Change 2001: The Scientific Basis: Contribution of Working Group I to the Third Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge, U.K., Cambridge University Press.
-* Solomon, S., D. Qin, et al., Eds. (2007). Technical Summary. In: Climate Change 2007: The Physical Science Basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge, United Kingdom and New York, NY, USA, Cambridge University Press.
-* <http://www.eoearth.org/article/IPCC_Fourth_Assessment_Report,_Working_Group_I:_Technical_Summary> See Table TS 2.
+* Solomon, S., D. Qin, et al., Eds. (2007). Technical Summary. In: Climate Change 2007: The Physical Science Basis. Contribution of Working Group I to the Fourth Assessment Report of the Intergovernmental Panel on Climate Change. Cambridge, United Kingdom and New York, NY, USA, Cambridge University Press. <http://www.eoearth.org/article/IPCC_Fourth_Assessment_Report,_Working_Group_I:_Technical_Summary> See Table TS 2.
 
 ## **Human Health Cancer**
 
