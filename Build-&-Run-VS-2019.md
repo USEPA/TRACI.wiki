@@ -1,3 +1,29 @@
+- [1. Installation Instructions for Developers](#1-installation-instructions-for-developers)
+  - [1.1. Local Installation](#11-local-installation)
+  - [1.2. Please refer to the User Manual (UM) and SOPs](#12-please-refer-to-the-user-manual-um-and-sops)
+  - [1.3. Prerequisites](#13-prerequisites)
+  - [1.4. Setup Virtual Environments](#14-setup-virtual-environments)
+  - [1.5. Setup Python Django project in Visual Studio 2019](#15-setup-python-django-project-in-visual-studio-2019)
+  - [1.6. INSTALLATION SETUP IDE](#16-installation-setup-ide)
+  - [1.7. Install postgreSQL @ <https://www.postgresql.org/download/windows/>](#17-install-postgresql--httpswwwpostgresqlorgdownloadwindows)
+  - [1.8. Install Python 64-bit 3.10.2 <https://www.python.org/downloads/>](#18-install-python-64-bit-3102-httpswwwpythonorgdownloads)
+  - [1.9. Install VS 2019 @ <https://www.visualstudio.com/vs/>](#19-install-vs-2019--httpswwwvisualstudiocomvs)
+  - [1.10. Install VS 2019 Extensions & Updates](#110-install-vs-2019-extensions--updates)
+  - [1.11. Install and Setup Python Virtual Environments](#111-install-and-setup-python-virtual-environments)
+    - [1.11.1. If traci is not yet a VS project, you will need to open it in visual studio to get a proj file. Else, skip these steps](#1111-if-traci-is-not-yet-a-vs-project-you-will-need-to-open-it-in-visual-studio-to-get-a-proj-file-else-skip-these-steps)
+    - [1.11.2. Add the 'traci' virtual environment to your VS project](#1112-add-the-traci-virtual-environment-to-your-vs-project)
+  - [1.12. Install Python Packages (if they weren't installed)](#112-install-python-packages-if-they-werent-installed)
+    - [1.12.1. The following pip packages are used and listed in requirements.txt](#1121-the-following-pip-packages-are-used-and-listed-in-requirementstxt)
+  - [1.13. Installing Spatial Dependencies for Data Viz](#113-installing-spatial-dependencies-for-data-viz)
+  - [1.14. BUILD and RUN DJANGO APP](#114-build-and-run-django-app)
+  - [1.15. INSTALLATION & UPDATES (to server)](#115-installation--updates-to-server)
+    - [1.15.1. RHEL/FEDORA Server](#1151-rhelfedora-server)
+      - [1.15.1.1. PostgreSQL Install](#11511-postgresql-install)
+    - [1.15.2. traci](#1152-traci)
+      - [1.15.2.1. Weekly security update commands](#11521-weekly-security-update-commands)
+
+***
+
 # 1. Installation Instructions for Developers
 
 The software has been developed by CESER to run as a Django/Python web app on the EPA RTP RHEL server.
@@ -80,7 +106,7 @@ If it does, then delete them. You’ll need to set up your local environment any
     *    Command run for importing a psql data dump:
          **psql -U postgres -d traci -f dumpfilename**
          Or if psql isn’t in the path, we cd into the psql installation directory\bin\ (location of psql.exe) and ran
-         **psql.exe-U postgres –d scfwe –f “path\to\filename.sql”**
+         **psql.exe-U postgres –d scfw- [1. Installation Instructions for Developers](#1-installation-instructions-for-developers)
 
 ## 1.8. Install Python 64-bit 3.10.2 <https://www.python.org/downloads/>
 

@@ -1,3 +1,21 @@
+- [1. Installation Instructions for Developers](#1-installation-instructions-for-developers)
+  - [1.1. Please refer to the User Manual (UM) and SOPs](#11-please-refer-to-the-user-manual-um-and-sops)
+  - [1.2. Prerequisites](#12-prerequisites)
+  - [1.3. Setup Virtual Environments](#13-setup-virtual-environments)
+  - [1.4. INSTALLATION SETUP IDE](#14-installation-setup-ide)
+  - [1.5. Install postgreSQL @ <https://www.postgresql.org/download/windows/>](#15-install-postgresql--httpswwwpostgresqlorgdownloadwindows)
+  - [1.6. Install Python 64-bit 3.9.1 <https://www.python.org/downloads/>](#16-install-python-64-bit-391-httpswwwpythonorgdownloads)
+  - [1.7. Install and Setup Python Virtual Environments](#17-install-and-setup-python-virtual-environments)
+    - [1.7.1. Add the 'traci' virtual environment to VS Code](#171-add-the-traci-virtual-environment-to-vs-code)
+  - [1.8. BUILD and RUN DJANGO APP](#18-build-and-run-django-app)
+  - [1.9. INSTALLATION & UPDATES (to server)](#19-installation--updates-to-server)
+    - [1.9.1. RHEL/FEDORA Server](#191-rhelfedora-server)
+      - [1.9.1.1. PostgreSQL Install](#1911-postgresql-install)
+    - [1.9.2. traci](#192-traci)
+      - [1.9.2.1. Weekly security update commands](#1921-weekly-security-update-commands)
+
+
+***
 # 1. Installation Instructions for Developers
 
 The software has been developed by CESER to run as a Django/Python web app on the EPA RTP RHEL server.
